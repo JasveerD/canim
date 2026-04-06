@@ -1,0 +1,17 @@
+# Build output
+build/
+.cache/
+
+# macOS
+.DS_Store
+
+# Compiled objects and binaries
+*.o
+*.a
+*.out
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
